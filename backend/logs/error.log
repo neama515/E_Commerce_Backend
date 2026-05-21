@@ -1,0 +1,835 @@
+05-05-2026 14:37:05 |ERROR|  Error | POST | /api/v/auth/register | : can't find /api/v/auth/register 
+Error: can't find /api/v/auth/register
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:171:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (E:\tasksNti\E_Commerce_Backend\node_modules\raw-body\index.js:238:16)
+    at done (E:\tasksNti\E_Commerce_Backend\node_modules\raw-body\index.js:227:7)
+05-05-2026 14:40:12 |ERROR|  Error | POST | /api/v1/auth/register | : User is not defined 
+ReferenceError: User is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:13:23
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:117:3)
+    at handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:295:15
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+05-05-2026 14:41:02 |ERROR|  Error | POST | /api/v1/auth/register | : email is not defined 
+ReferenceError: email is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:23:12
+05-05-2026 14:41:28 |ERROR|  Error | POST | /api/v1/auth/register | : jwt is not defined 
+ReferenceError: jwt is not defined
+    at createToken (E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:6:3)
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:25:17
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+05-05-2026 14:41:56 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:17:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+05-05-2026 14:42:16 |ERROR|  Error | POST | /api/v1/auth/register | : res is not defined 
+ReferenceError: res is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:27:4
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 10:55:01 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=ri4z54rl | : can't find /socket.io/?EIO=4&transport=polling&t=ri4z54rl 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=ri4z54rl
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:02 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=ri5sy9hq | : can't find /socket.io/?EIO=4&transport=polling&t=ri5sy9hq 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=ri5sy9hq
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:06 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=ri8ut1a6 | : can't find /socket.io/?EIO=4&transport=polling&t=ri8ut1a6 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=ri8ut1a6
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:08 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=riaff44v | : can't find /socket.io/?EIO=4&transport=polling&t=riaff44v 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=riaff44v
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:11 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=ricqaz5l | : can't find /socket.io/?EIO=4&transport=polling&t=ricqaz5l 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=ricqaz5l
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:14 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=rif298ci | : can't find /socket.io/?EIO=4&transport=polling&t=rif298ci 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=rif298ci
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:16 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=riglcwuf | : can't find /socket.io/?EIO=4&transport=polling&t=riglcwuf 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=riglcwuf
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:55:20 |ERROR|  Error | GET | /socket.io/?EIO=4&transport=polling&t=rijotc6c | : can't find /socket.io/?EIO=4&transport=polling&t=rijotc6c 
+Error: can't find /socket.io/?EIO=4&transport=polling&t=rijotc6c
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+06-05-2026 10:56:29 |ERROR|  Error | POST | /api/v1/auth/login | : can't find /api/v1/auth/login 
+Error: can't find /api/v1/auth/login
+    at E:\tasksNti\E_Commerce_Backend\index.js:19:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:688:15
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:276:14)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+    at router (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:60:12)
+06-05-2026 10:57:06 |ERROR|  Error | POST | /api/v1/auth/login | : bcrypt is not defined 
+ReferenceError: bcrypt is not defined
+    at userSchema.methods.correctPassword (E:\tasksNti\E_Commerce_Backend\models\user.model.js:39:3)
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:42:31
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:11:48 |ERROR|  Error | POST | /api/v1/auth/register | : hashedPassword is not defined 
+ReferenceError: hashedPassword is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:21:15
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:14:25 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:16:59 |ERROR|  Error | POST | /api/v1/auth/register | : Expected double-quoted property name in JSON at position 81 (line 5 column 1) 
+SyntaxError: Expected double-quoted property name in JSON at position 81 (line 5 column 1)
+    at JSON.parse (<anonymous>)
+    at parse (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:72:19)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:162:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+    at invokeCallback (E:\tasksNti\E_Commerce_Backend\node_modules\raw-body\index.js:238:16)
+    at done (E:\tasksNti\E_Commerce_Backend\node_modules\raw-body\index.js:227:7)
+    at IncomingMessage.onEnd (E:\tasksNti\E_Commerce_Backend\node_modules\raw-body\index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+06-05-2026 11:17:07 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:17:19 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:21:05 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:21:38 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:22:42 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:22:48 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:23:26 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:24:31 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:24:50 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 11:24:57 |ERROR|  Error | POST | /api/v1/auth/register | : E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null } 
+MongoServerError: E11000 duplicate key error collection: eCommerce.users index: email_1 dup key: { email: null }
+    at InsertOneOperation.handleOk (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\insert.js:51:19)
+    at executeOperationWithRetries (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:194:34)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async executeOperation (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\operations\execute_operation.js:83:16)
+    at async Collection.insertOne (E:\tasksNti\E_Commerce_Backend\node_modules\mongodb\lib\collection.js:154:16)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:428:16)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async Function.create (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:2747:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:18:19
+06-05-2026 11:35:24 |ERROR|  Error | POST | /api/v1/auth/login/products | : can't find /api/v1/auth/login/products 
+Error: can't find /api/v1/auth/login/products
+    at E:\tasksNti\E_Commerce_Backend\index.js:22:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:688:15
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:276:14)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+    at router (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:60:12)
+06-05-2026 11:36:03 |ERROR|  Error | POST | /api/v1/products | : ENOENT: no such file or directory, open 'E:\tasksNti\E_Commerce_Backend\uploads\1778056563285-about.jpeg' 
+Error: ENOENT: no such file or directory, open 'E:\tasksNti\E_Commerce_Backend\uploads\1778056563285-about.jpeg'
+06-05-2026 12:21:02 |ERROR|  Error | PUT | /api/v1/products/69fafe03770cfa043a42b5dd | : Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at E:\tasksNti\E_Commerce_Backend\controllers\product.controller.js:39:9
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at E:\tasksNti\E_Commerce_Backend\middlewares\role.middleware.js:11:5
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at exports.authanticate (E:\tasksNti\E_Commerce_Backend\middlewares\auth.middleware.js:26:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+06-05-2026 12:21:45 |ERROR|  Error | PUT | /api/v1/products/69fafe03770cfa043a42b5dd | : Cannot destructure property 'name' of 'req.body' as it is undefined. 
+TypeError: Cannot destructure property 'name' of 'req.body' as it is undefined.
+    at E:\tasksNti\E_Commerce_Backend\controllers\product.controller.js:39:9
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at E:\tasksNti\E_Commerce_Backend\middlewares\role.middleware.js:11:5
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at exports.authanticate (E:\tasksNti\E_Commerce_Backend\middlewares\auth.middleware.js:26:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:25:54 |ERROR|  Error | GET | /api/v1/cart/getCart | : can't find /api/v1/cart/getCart 
+Error: can't find /api/v1/cart/getCart
+    at E:\tasksNti\E_Commerce_Backend\index.js:23:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:688:15
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:276:14)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+    at router (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:60:12)
+09-05-2026 16:26:57 |ERROR|  Error | GET | /api/v1/cart | : can't find /api/v1/cart 
+Error: can't find /api/v1/cart
+    at E:\tasksNti\E_Commerce_Backend\index.js:23:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:688:15
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:276:14)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+    at router (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:60:12)
+09-05-2026 16:26:59 |ERROR|  Error | GET | /api/v1/cart | : can't find /api/v1/cart 
+Error: can't find /api/v1/cart
+    at E:\tasksNti\E_Commerce_Backend\index.js:23:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:688:15
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:276:14)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+    at router (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:60:12)
+09-05-2026 16:29:33 |ERROR|  Error | GET | /api/v1/cart | : Cannot read properties of undefined (reading '_id') 
+TypeError: Cannot read properties of undefined (reading '_id')
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:8:47
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:117:3)
+    at handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:295:15
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+09-05-2026 16:30:17 |ERROR|  Error | GET | /api/v1/cart | : Cannot read properties of undefined (reading '_id') 
+TypeError: Cannot read properties of undefined (reading '_id')
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:8:47
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:117:3)
+    at handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:295:15
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+09-05-2026 16:30:40 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:40:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:30:49 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:40:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:31:32 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:40:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:31:33 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:40:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:33:16 |ERROR|  Error | GET | /api/v1/cart | : Cannot read properties of undefined (reading '_id') 
+TypeError: Cannot read properties of undefined (reading '_id')
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:8:47
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:117:3)
+    at handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:295:15
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+09-05-2026 16:33:32 |ERROR|  Error | GET | /api/v1/cart | : Cannot read properties of undefined (reading '_id') 
+TypeError: Cannot read properties of undefined (reading '_id')
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:8:47
+    at E:\tasksNti\E_Commerce_Backend\utilites\catchAsync.uti.js:2:28
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:157:13)
+    at Route.dispatch (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\route.js:117:3)
+    at handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:435:11)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:295:15
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+09-05-2026 16:58:04 |ERROR|  Error | POST | /api/v1/cart | : product is not defined 
+ReferenceError: product is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:29:3
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:58:51 |ERROR|  Error | POST | /api/v1/cart | : product is not defined 
+ReferenceError: product is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:39:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 16:59:38 |ERROR|  Error | POST | /api/v1/cart | : product is not defined 
+ReferenceError: product is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:40:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+09-05-2026 17:02:02 |ERROR|  Error | POST | /api/v1/cart | : product is not defined 
+ReferenceError: product is not defined
+    at E:\tasksNti\E_Commerce_Backend\controllers\cart.controller.js:40:34
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-05-2026 00:26:32 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:26:33 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:26:34 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:26:35 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:26:58 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:27:00 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:27:04 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:28:53 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:28:54 |ERROR|  Error | GET | /api/v1/products | : allowedOrigins.includes is not a function 
+TypeError: allowedOrigins.includes is not a function
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:10:26)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:29:31 |ERROR|  Error | GET | /api/v1/products | : cors policy : origin not allowed 
+Error: cors policy : origin not allowed
+    at origin (E:\tasksNti\E_Commerce_Backend\middlewares\cors.middleware.js:16:19)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:219:13
+    at optionsCallback (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:199:9)
+    at corsMiddleware (E:\tasksNti\E_Commerce_Backend\node_modules\cors\lib\index.js:204:7)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at Function.handle (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:186:3)
+20-05-2026 00:31:14 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:34:12 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:36:55 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:37:13 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:39:43 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:40:02 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:40:41 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:41:25 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:29:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:46:55 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:48:05 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 00:49:33 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:11:01 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:11:43 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:11:44 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:11:49 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:12:00 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 01:12:42 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:49:9
+20-05-2026 01:12:52 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:49:9
+20-05-2026 05:31:23 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:49:9
+20-05-2026 05:31:28 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:49:9
+20-05-2026 05:31:44 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:49:9
+20-05-2026 05:34:15 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:57:9
+20-05-2026 05:34:29 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 05:34:30 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 05:34:46 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:57:9
+20-05-2026 05:35:55 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-05-2026 05:37:43 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-05-2026 05:38:11 |ERROR|  Error | POST | /api/v1/auth/register | : This phone number already has an account 
+Error: This phone number already has an account
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:16:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+20-05-2026 05:41:32 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 05:42:02 |ERROR|  Error | POST | /api/v1/order | : Product validation failed: categoryId: Path `categoryId` is required. 
+ValidationError: Product validation failed: categoryId: Path `categoryId` is required.
+    at model.validate (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\document.js:2864:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async model.$__save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:393:7)
+    at async model.save (E:\tasksNti\E_Commerce_Backend\node_modules\mongoose\lib\model.js:667:5)
+    at async E:\tasksNti\E_Commerce_Backend\controllers\order.controller.js:47:3
+20-05-2026 05:42:38 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 05:42:59 |ERROR|  Error | GET | /1778063800005-about.jpeg | : can't find /1778063800005-about.jpeg 
+Error: can't find /1778063800005-about.jpeg
+    at E:\tasksNti\E_Commerce_Backend\index.js:30:8
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+    at E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:297:9
+    at processParams (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:582:12)
+    at next (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:291:5)
+    at read (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\read.js:53:5)
+    at jsonParser (E:\tasksNti\E_Commerce_Backend\node_modules\body-parser\lib\types\json.js:88:5)
+    at Layer.handleRequest (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\lib\layer.js:152:17)
+    at trimPrefix (E:\tasksNti\E_Commerce_Backend\node_modules\express\node_modules\router\index.js:342:13)
+20-05-2026 05:46:40 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:59:9
+20-05-2026 05:49:33 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:59:9
+20-05-2026 05:50:59 |ERROR|  Error | POST | /api/v1/auth/login | : Invalid credentials 
+Error: Invalid credentials
+    at E:\tasksNti\E_Commerce_Backend\controllers\auth.controller.js:59:9
